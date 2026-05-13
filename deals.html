@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Offers | Brand Mobile Shoppy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .deals-hero {
+            padding-top: 150px;
+            text-align: center;
+            min-height: auto;
+            margin-bottom: 50px;
+        }
+
+        .offer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto 100px;
+            padding: 0 5%;
+        }
+
+        .offer-card {
+            border: 1px solid var(--primary);
+            box-shadow: 0 10px 30px rgba(255, 106, 0, 0.1);
+        }
+
+        .offer-card h3 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .offer-card p {
+            margin-bottom: 20px;
+        }
+
+        .terms {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="text-gradient">Brand</span> Mobile Shoppy
+            </a>
+            <div class="nav-links" style="display:flex; align-items:center; gap:20px;">
+                <a href="index.html">← Back to Home</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <main>
+        <section class="deals-hero fade-in-up">
+            <div class="badge">🔥 Store Wide Offers</div>
+            <h1>Current <span class="text-gradient">Deals & Discounts</span></h1>
+            <p>Visit our store in Sangola to claim these exclusive offers today.</p>
+        </section>
+
+        <section class="offer-grid">
+            <!-- Product 1 -->
+            <div class="product-card glass-card fade-in-up" style="position: relative;">
+                <div class="deal-badge">-₹10,000 OFF</div>
+                <div class="card-img-container">
+                    <img src="assets/iphone_mockup.png" alt="iPhone 15 Pro">
+                </div>
+                <div class="card-content">
+                    <h3>iPhone 15 Pro (256GB)</h3>
+                    <p>Titanium frame, A17 Pro chip. The ultimate flagship experience.</p>
+                    <div class="price-container">
+                        <span class="old-price">₹1,34,900</span>
+                        <span class="new-price">₹1,24,900</span>
+                    </div>
+                    <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20buy%20the%20iPhone%2015%20Pro%20for%20%E2%82%B91,24,900" class="btn btn-primary" style="width: 100%; text-align: center;" target="_blank">Buy via WhatsApp</a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card glass-card fade-in-up" style="position: relative; transition-delay: 0.1s;">
+                <div class="deal-badge">-₹10,000 OFF</div>
+                <div class="card-img-container">
+                    <img src="assets/samsung_mockup.png" alt="Samsung Galaxy S24 Ultra">
+                </div>
+                <div class="card-content">
+                    <h3>Galaxy S24 Ultra</h3>
+                    <p>Galaxy AI, Titanium build, and the incredible built-in S Pen.</p>
+                    <div class="price-container">
+                        <span class="old-price">₹1,29,999</span>
+                        <span class="new-price">₹1,19,999</span>
+                    </div>
+                    <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20buy%20the%20Galaxy%20S24%20Ultra%20for%20%E2%82%B91,19,999" class="btn btn-primary" style="width: 100%; text-align: center;" target="_blank">Buy via WhatsApp</a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card glass-card fade-in-up" style="position: relative; transition-delay: 0.2s;">
+                <div class="deal-badge">-₹5,000 OFF</div>
+                <div class="card-img-container">
+                    <img src="assets/oneplus_mockup.png" alt="OnePlus 12">
+                </div>
+                <div class="card-content">
+                    <h3>OnePlus 12 (256GB)</h3>
+                    <p>Snapdragon 8 Gen 3, Hasselblad Camera, and ultra-fast charging.</p>
+                    <div class="price-container">
+                        <span class="old-price">₹64,999</span>
+                        <span class="new-price">₹59,999</span>
+                    </div>
+                    <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20buy%20the%20OnePlus%2012%20for%20%E2%82%B959,999" class="btn btn-primary" style="width: 100%; text-align: center;" target="_blank">Buy via WhatsApp</a>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card glass-card fade-in-up" style="position: relative; transition-delay: 0.3s;">
+                <div class="deal-badge">50% OFF</div>
+                <div class="card-img-container">
+                    <img src="assets/earbuds_mockup.png" alt="Premium Earbuds">
+                </div>
+                <div class="card-content">
+                    <h3>Pro ANC Earbuds</h3>
+                    <p>Active Noise Cancellation, 30-hour battery life, immersive sound.</p>
+                    <div class="price-container">
+                        <span class="old-price">₹4,999</span>
+                        <span class="new-price">₹2,499</span>
+                    </div>
+                    <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20buy%20the%20Pro%20ANC%20Earbuds%20for%20%E2%82%B92,499" class="btn btn-primary" style="width: 100%; text-align: center;" target="_blank">Buy via WhatsApp</a>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card glass-card fade-in-up" style="position: relative; transition-delay: 0.4s;">
+                <div class="deal-badge">50% OFF</div>
+                <div class="card-img-container">
+                    <img src="assets/smartwatch_mockup.png" alt="Smartwatch">
+                </div>
+                <div class="card-content">
+                    <h3>Ultra Smartwatch</h3>
+                    <p>Amoled Display, fitness tracking, and Bluetooth calling support.</p>
+                    <div class="price-container">
+                        <span class="old-price">₹7,999</span>
+                        <span class="new-price">₹3,999</span>
+                    </div>
+                    <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20buy%20the%20Ultra%20Smartwatch%20for%20%E2%82%B93,999" class="btn btn-primary" style="width: 100%; text-align: center;" target="_blank">Buy via WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Brand Mobile Shoppy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to Top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
